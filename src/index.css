@@ -12,4 +12,6 @@ body { margin: 0; min-width: 320px; }
 @keyframes pulseBar { to { transform: scaleY(.25); } }
 .audio-range { height: 4px; flex: 1; appearance: none; border-radius: 10px; background: linear-gradient(to right, #d6ff3f var(--value), rgba(255,255,255,.15) var(--value)); cursor: pointer; }
 .audio-range::-webkit-slider-thumb { appearance: none; width: 13px; height: 13px; border-radius: 50%; background: #d6ff3f; }
+.morph-range { height: 4px; flex: 1; appearance: none; border-radius: 999px; background: rgba(7,9,12,.25); cursor: pointer; }
+.morph-range::-webkit-slider-thumb { appearance: none; width: 13px; height: 13px; border-radius: 50%; background: #07090c; }
 .sound-card { box-shadow: 0 25px 80px rgba(0,0,0,.25); }
